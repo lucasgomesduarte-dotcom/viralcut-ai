@@ -2,3 +2,4 @@ streamlit
 faster-whisper
 yt-dlp[default]
 requests
+# Atualização das dependências de importação
