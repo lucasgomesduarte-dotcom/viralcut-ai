@@ -1,14 +1,6 @@
-ViralCut AI — protótipo local para Mac
-Instale Homebrew (brew.sh) e Ollama (ollama.com). Abra Ollama.
-No Terminal, dentro desta pasta, execute:
-  brew install python@3.11 ffmpeg
-  ollama pull qwen2.5:7b
-  python3.11 -m venv .venv
-  source .venv/bin/activate
-  pip install -r requirements.txt
-  streamlit run app.py
-O navegador abrirá o site local. A primeira transcrição baixa o modelo Whisper small.
-Use vídeos próprios ou autorizados. Cole o link HTTPS do YouTube, confirme a autorização e clique em Gerar cortes. Se o acesso falhar, envie o arquivo original. Os cortes são renderizados automaticamente.
-A nota é uma avaliação editorial, não uma previsão validada de visualizações.
-Exportação vertical com barras quando necessário e legendas estáticas; sem rastreamento facial.
-Requer FFmpeg com filtro subtitles (libass). Protótipo não testado de ponta a ponta no Mac.
+ViralCut AI Cloud — versão gratuita experimental
+1. Crie uma conta gratuita no github.com e um repositório.
+2. Envie app.py, requirements.txt e packages.txt para o repositório.
+3. Entre em share.streamlit.io com sua conta GitHub, escolha Create app, selecione o repositório e app.py, e publique.
+4. Abra o endereço gerado no navegador. Não é necessário instalar programas no Mac.
+Limites: 15 minutos por vídeo, até 5 cortes, processamento CPU. O ranking é heurístico, não um modelo generativo nem previsão de visualizações. Whisper transcreve o áudio. O YouTube pode bloquear servidores compartilhados; use o arquivo original autorizado nesse caso. Hospedagem gratuita tem limites de memória, tempo e disponibilidade. Não publique conteúdo sem autorização. Não foi testado em hospedagem real. Arquivos temporários podem persistir até reinício do servidor; não use conteúdo confidencial em app público.
